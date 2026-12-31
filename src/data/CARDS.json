@@ -1,0 +1,1118 @@
+{
+  "truth": [
+    {
+      "id": "truth-01",
+      "category": "truth",
+      "title": "Truth #1",
+      "text": "Apa pelajaran yang paling kamu sukai (atau paling kamu tunggu) saat di kelas, dan apa alasannya?"
+    },
+    {
+      "id": "truth-02",
+      "category": "truth",
+      "title": "Truth #2",
+      "text": "Materi pelajaran apa yang sejujurnya paling sering bikin kamu bingung atau mengantuk?"
+    },
+    {
+      "id": "truth-03",
+      "category": "truth",
+      "title": "Truth #3",
+      "text": "Pernahkah kamu berpura-pura paham saat guru menjelaskan, padahal sebenarnya masih bingung?"
+    },
+    {
+      "id": "truth-04",
+      "category": "truth",
+      "title": "Truth #4",
+      "text": "Kalau jujur pada diri sendiri, bagian mana dari PR atau tugas sekolah yang paling sering kamu tunda?"
+    },
+    {
+      "id": "truth-05",
+      "category": "truth",
+      "title": "Truth #5",
+      "text": "Apa topik sejarah, IPA, atau matematika yang dulu kamu kira sulit, tapi ternyata lumayan seru?"
+    },
+    {
+      "id": "truth-06",
+      "category": "truth",
+      "title": "Truth #6",
+      "text": "Pernahkah kamu menyalin atau mengintip jawaban teman, dan apa yang kamu rasakan setelahnya?"
+    },
+    {
+      "id": "truth-07",
+      "category": "truth",
+      "title": "Truth #7",
+      "text": "Saat membaca buku pelajaran, apakah kamu benar-benar membacanya sampai habis atau sering melompati bagian tertentu?"
+    },
+    {
+      "id": "truth-08",
+      "category": "truth",
+      "title": "Truth #8",
+      "text": "Apa alasan paling jujur mengapa kamu pernah lupa mengerjakan tugas atau membawa perlengkapan sekolah?"
+    },
+    {
+      "id": "truth-09",
+      "category": "truth",
+      "title": "Truth #9",
+      "text": "Menurutmu, kamu lebih sering belajar sungguh-sungguh karena ingin tahu atau karena takut dimarahi/dapat nilai jelek?"
+    },
+    {
+      "id": "truth-10",
+      "category": "truth",
+      "title": "Truth #10",
+      "text": "Keterampilan dasar apa (seperti perkalian, membaca peta, atau menulis rapi) yang sejujurnya masih perlu kamu latih lagi?"
+    },
+    {
+      "id": "truth-11",
+      "category": "truth",
+      "title": "Truth #11",
+      "text": "Pernahkah kamu menebak asal-asalan saat kuis atau ulangan tanpa mencoba menghitungnya dulu?"
+    },
+    {
+      "id": "truth-12",
+      "category": "truth",
+      "title": "Truth #12",
+      "text": "Siapa guru atau pembimbing yang paling membuatmu berani bertanya saat tidak mengerti pelajaran?"
+    },
+    {
+      "id": "truth-13",
+      "category": "truth",
+      "title": "Truth #13",
+      "text": "Apa kebiasaan belajar di rumah yang sebenarnya kurang efektif, tapi masih sering kamu lakukan?"
+    },
+    {
+      "id": "truth-14",
+      "category": "truth",
+      "title": "Truth #14",
+      "text": "Jika nilai rapormu dibuka di depan meja ini, pelajaran mana yang paling membuatmu merasa \"wah, ini memang hasil usahaku\"?"
+    },
+    {
+      "id": "truth-15",
+      "category": "truth",
+      "title": "Truth #15",
+      "text": "Pernahkah kamu ikut-ikutan bilang \"susah\" pada sebuah pelajaran hanya karena teman-temanmu juga bilang begitu?"
+    },
+    {
+      "id": "truth-16",
+      "category": "truth",
+      "title": "Truth #16",
+      "text": "Apa jenis tugas yang paling jujur kamu sukai: menulis cerita, menghitung, menggambar, atau presentasi?"
+    },
+    {
+      "id": "truth-17",
+      "category": "truth",
+      "title": "Truth #17",
+      "text": "Saat kerja kelompok, apakah kamu selalu mengerjakan bagianmu dengan jujur atau kadang mengandalkan teman?"
+    },
+    {
+      "id": "truth-18",
+      "category": "truth",
+      "title": "Truth #18",
+      "text": "Apa buku cerita atau bacaan edukatif terakhir yang benar-benar kamu selesaikan tanpa dipaksa?"
+    },
+    {
+      "id": "truth-19",
+      "category": "truth",
+      "title": "Truth #19",
+      "text": "Pernahkah kamu merasa iri dengan nilai teman, lalu bagaimana cara kamu menyikapinya?"
+    },
+    {
+      "id": "truth-20",
+      "category": "truth",
+      "title": "Truth #20",
+      "text": "Di jam berapa biasanya otakmu paling fokus untuk belajar, dan kapan paling tidak fokus?"
+    },
+    {
+      "id": "truth-21",
+      "category": "truth",
+      "title": "Truth #21",
+      "text": "Apa kesalahan paling konyol yang pernah kamu buat saat praktik IPA, olahraga, atau prakarya?"
+    },
+    {
+      "id": "truth-22",
+      "category": "truth",
+      "title": "Truth #22",
+      "text": "Kalau ada kuis mendadak tentang materi minggu lalu, sejujurnya kamu siap atau panik?"
+    },
+    {
+      "id": "truth-23",
+      "category": "truth",
+      "title": "Truth #23",
+      "text": "Apa aturan sekolah atau tata tertib yang paling sering kamu langgar secara tidak sengaja?"
+    },
+    {
+      "id": "truth-24",
+      "category": "truth",
+      "title": "Truth #24",
+      "text": "Menurutmu, apakah kamu lebih sering meminta bantuan saat benar-benar mentok atau terlalu cepat menyerah?"
+    },
+    {
+      "id": "truth-25",
+      "category": "truth",
+      "title": "Truth #25",
+      "text": "Jika harus jujur pada diri sendiri, satu kebiasaan belajar apa yang paling ingin kamu perbaiki bulan ini?"
+    }
+  ],
+  "dare": [
+    {
+      "id": "dare-01",
+      "category": "dare",
+      "title": "Kuis Dare #1",
+      "text": "Siapa yang membacakan teks Proklamasi Kemerdekaan Indonesia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mohammad Hatta"
+        },
+        {
+          "key": "B",
+          "text": "Ir. Soekarno"
+        },
+        {
+          "key": "C",
+          "text": "Soedirman"
+        },
+        {
+          "key": "D",
+          "text": "Ki Hajar Dewantara"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-02",
+      "category": "dare",
+      "title": "Kuis Dare #2",
+      "text": "Di kota mana Proklamasi Kemerdekaan Indonesia dibacakan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bandung"
+        },
+        {
+          "key": "B",
+          "text": "Surabaya"
+        },
+        {
+          "key": "C",
+          "text": "Jakarta"
+        },
+        {
+          "key": "D",
+          "text": "Yogyakarta"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-03",
+      "category": "dare",
+      "title": "Kuis Dare #3",
+      "text": "Pada tahun berapa Sumpah Pemuda diikrarkan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1945"
+        },
+        {
+          "key": "B",
+          "text": "1928"
+        },
+        {
+          "key": "C",
+          "text": "1908"
+        },
+        {
+          "key": "D",
+          "text": "1930"
+        }
+      ],
+      "correct": "B",
+      "reward": 3,
+      "penalty": 3
+    },
+    {
+      "id": "dare-04",
+      "category": "dare",
+      "title": "Kuis Dare #4",
+      "text": "Apa nama lagu kebangsaan Indonesia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bagimu Negeri"
+        },
+        {
+          "key": "B",
+          "text": "Garuda Pancasila"
+        },
+        {
+          "key": "C",
+          "text": "Indonesia Raya"
+        },
+        {
+          "key": "D",
+          "text": "Tanah Airku"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-05",
+      "category": "dare",
+      "title": "Kuis Dare #5",
+      "text": "Siapa yang menjahit bendera Merah Putih pertama kali?",
+      "options": [
+        {
+          "key": "A",
+          "text": "R.A. Kartini"
+        },
+        {
+          "key": "B",
+          "text": "Fatmawati"
+        },
+        {
+          "key": "C",
+          "text": "Cut Nyak Dien"
+        },
+        {
+          "key": "D",
+          "text": "Dewi Sartika"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-06",
+      "category": "dare",
+      "title": "Kuis Dare #6",
+      "text": "Siapa tokoh yang dijuluki Bapak Pendidikan Nasional?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ir. Soekarno"
+        },
+        {
+          "key": "B",
+          "text": "Mohammad Hatta"
+        },
+        {
+          "key": "C",
+          "text": "Ki Hajar Dewantara"
+        },
+        {
+          "key": "D",
+          "text": "Soedirman"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-07",
+      "category": "dare",
+      "title": "Kuis Dare #7",
+      "text": "Apa julukan Kota Surabaya yang berkaitan dengan pertempuran 10 November?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kota Pendidikan"
+        },
+        {
+          "key": "B",
+          "text": "Kota Pahlawan"
+        },
+        {
+          "key": "C",
+          "text": "Kota Hujan"
+        },
+        {
+          "key": "D",
+          "text": "Kota Kembang"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-08",
+      "category": "dare",
+      "title": "Kuis Dare #8",
+      "text": "Siapa pahlawan perempuan dari Jepara yang memperjuangkan emansipasi wanita?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cut Nyak Dien"
+        },
+        {
+          "key": "B",
+          "text": "Dewi Sartika"
+        },
+        {
+          "key": "C",
+          "text": "R.A. Kartini"
+        },
+        {
+          "key": "D",
+          "text": "Martha Christina Tiahahu"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-09",
+      "category": "dare",
+      "title": "Kuis Dare #9",
+      "text": "Apa nama kerajaan Hindu-Buddha terkenal di Jawa Timur yang dipimpin Hayam Wuruk?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kerajaan Sriwijaya"
+        },
+        {
+          "key": "B",
+          "text": "Kerajaan Majapahit"
+        },
+        {
+          "key": "C",
+          "text": "Kerajaan Mataram"
+        },
+        {
+          "key": "D",
+          "text": "Kerajaan Kutai"
+        }
+      ],
+      "correct": "B",
+      "reward": 3,
+      "penalty": 3
+    },
+    {
+      "id": "dare-10",
+      "category": "dare",
+      "title": "Kuis Dare #10",
+      "text": "Di provinsi mana letak Candi Borobudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jawa Barat"
+        },
+        {
+          "key": "B",
+          "text": "Jawa Timur"
+        },
+        {
+          "key": "C",
+          "text": "Jawa Tengah"
+        },
+        {
+          "key": "D",
+          "text": "Banten"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-11",
+      "category": "dare",
+      "title": "Kuis Dare #11",
+      "text": "Apa nama alat untuk menentukan arah mata angin?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Termometer"
+        },
+        {
+          "key": "B",
+          "text": "Kompas"
+        },
+        {
+          "key": "C",
+          "text": "Barometer"
+        },
+        {
+          "key": "D",
+          "text": "Mikroskop"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-12",
+      "category": "dare",
+      "title": "Kuis Dare #12",
+      "text": "Garis khayal yang membelah Bumi menjadi bagian utara dan selatan disebut?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Garis bujur"
+        },
+        {
+          "key": "B",
+          "text": "Garis lintang"
+        },
+        {
+          "key": "C",
+          "text": "Garis khatulistiwa"
+        },
+        {
+          "key": "D",
+          "text": "Garis meridian"
+        }
+      ],
+      "correct": "C",
+      "reward": 3,
+      "penalty": 3
+    },
+    {
+      "id": "dare-13",
+      "category": "dare",
+      "title": "Kuis Dare #13",
+      "text": "Apa nama pulau terbesar di Indonesia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jawa"
+        },
+        {
+          "key": "B",
+          "text": "Sumatra"
+        },
+        {
+          "key": "C",
+          "text": "Kalimantan"
+        },
+        {
+          "key": "D",
+          "text": "Bali"
+        }
+      ],
+      "correct": "C",
+      "reward": 3,
+      "penalty": 3
+    },
+    {
+      "id": "dare-14",
+      "category": "dare",
+      "title": "Kuis Dare #14",
+      "text": "Di pulau mana letak Pulau Bali?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pulau Jawa"
+        },
+        {
+          "key": "B",
+          "text": "Kepulauan Nusa Tenggara/Bali"
+        },
+        {
+          "key": "C",
+          "text": "Pulau Sumatra"
+        },
+        {
+          "key": "D",
+          "text": "Pulau Kalimantan"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-15",
+      "category": "dare",
+      "title": "Kuis Dare #15",
+      "text": "Apa sebutan untuk orang yang membuat atau menghasilkan barang?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Konsumen"
+        },
+        {
+          "key": "B",
+          "text": "Distributor"
+        },
+        {
+          "key": "C",
+          "text": "Produsen"
+        },
+        {
+          "key": "D",
+          "text": "Pedagang"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-16",
+      "category": "dare",
+      "title": "Kuis Dare #16",
+      "text": "Apa sebutan untuk orang yang membeli dan memakai barang?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Produsen"
+        },
+        {
+          "key": "B",
+          "text": "Konsumen"
+        },
+        {
+          "key": "C",
+          "text": "Distributor"
+        },
+        {
+          "key": "D",
+          "text": "Pengusaha"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-17",
+      "category": "dare",
+      "title": "Kuis Dare #17",
+      "text": "Apa sebutan untuk pihak yang mengantar barang dari pabrik ke toko?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Konsumen"
+        },
+        {
+          "key": "B",
+          "text": "Produsen"
+        },
+        {
+          "key": "C",
+          "text": "Distributor"
+        },
+        {
+          "key": "D",
+          "text": "Pembeli"
+        }
+      ],
+      "correct": "C",
+      "reward": 3,
+      "penalty": 3
+    },
+    {
+      "id": "dare-18",
+      "category": "dare",
+      "title": "Kuis Dare #18",
+      "text": "Apa nama kegiatan tukar-menukar barang tanpa memakai uang?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jual beli"
+        },
+        {
+          "key": "B",
+          "text": "Barter"
+        },
+        {
+          "key": "C",
+          "text": "Menabung"
+        },
+        {
+          "key": "D",
+          "text": "Distribusi"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-19",
+      "category": "dare",
+      "title": "Kuis Dare #19",
+      "text": "Apa nama tempat resmi untuk menyimpan dan menabung uang?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasar"
+        },
+        {
+          "key": "B",
+          "text": "Koperasi"
+        },
+        {
+          "key": "C",
+          "text": "Bank"
+        },
+        {
+          "key": "D",
+          "text": "Kantor pos"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-20",
+      "category": "dare",
+      "title": "Kuis Dare #20",
+      "text": "Sebutkan satu contoh kenampakan alam berupa perairan luas!",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gunung"
+        },
+        {
+          "key": "B",
+          "text": "Dataran tinggi"
+        },
+        {
+          "key": "C",
+          "text": "Laut atau samudra"
+        },
+        {
+          "key": "D",
+          "text": "Bukit"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-21",
+      "category": "dare",
+      "title": "Kuis Dare #21",
+      "text": "Apa nama batas wilayah paling kecil dalam pemerintahan di Indonesia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kecamatan"
+        },
+        {
+          "key": "B",
+          "text": "Kabupaten"
+        },
+        {
+          "key": "C",
+          "text": "RT (Rukun Tetangga)"
+        },
+        {
+          "key": "D",
+          "text": "Provinsi"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-22",
+      "category": "dare",
+      "title": "Kuis Dare #22",
+      "text": "Apa nama lembaga sosial pertama yang dikenal anak sejak lahir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sekolah"
+        },
+        {
+          "key": "B",
+          "text": "Keluarga"
+        },
+        {
+          "key": "C",
+          "text": "Masyarakat"
+        },
+        {
+          "key": "D",
+          "text": "Organisasi"
+        }
+      ],
+      "correct": "B",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-23",
+      "category": "dare",
+      "title": "Kuis Dare #23",
+      "text": "Apa nama mata uang resmi negara Indonesia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ringgit"
+        },
+        {
+          "key": "B",
+          "text": "Dollar"
+        },
+        {
+          "key": "C",
+          "text": "Rupiah"
+        },
+        {
+          "key": "D",
+          "text": "Yen"
+        }
+      ],
+      "correct": "C",
+      "reward": 1,
+      "penalty": 3
+    },
+    {
+      "id": "dare-24",
+      "category": "dare",
+      "title": "Kuis Dare #24",
+      "text": "Sebutkan satu negara tetangga Indonesia di Asia Tenggara!",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jepang"
+        },
+        {
+          "key": "B",
+          "text": "Korea Selatan"
+        },
+        {
+          "key": "C",
+          "text": "Malaysia"
+        },
+        {
+          "key": "D",
+          "text": "Australia"
+        }
+      ],
+      "correct": "C",
+      "reward": 2,
+      "penalty": 3
+    },
+    {
+      "id": "dare-25",
+      "category": "dare",
+      "title": "Kuis Dare #25",
+      "text": "Apa manfaat utama gotong royong di lingkungan rumah?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membuat pekerjaan semakin sulit"
+        },
+        {
+          "key": "B",
+          "text": "Pekerjaan menjadi lebih ringan dan cepat selesai"
+        },
+        {
+          "key": "C",
+          "text": "Menghabiskan waktu"
+        },
+        {
+          "key": "D",
+          "text": "Menambah pekerjaan orang lain"
+        }
+      ],
+      "correct": "B",
+      "reward": 3,
+      "penalty": 3
+    }
+  ],
+  "joker": [
+    {
+      "id": "joker-01",
+      "category": "joker",
+      "title": "Laju Kilat",
+      "kind": "benefit",
+      "text": "Maju 7 petak sekarang juga.",
+      "effectLabel": "Maju 7 petak",
+      "effect": {
+        "type": "MOVE_FORWARD",
+        "value": 7
+      }
+    },
+    {
+      "id": "joker-02",
+      "category": "joker",
+      "title": "Amankan Pos",
+      "kind": "benefit",
+      "text": "Dapatkan status Check Point aktif di posisi sekarang (atau lompat ke Check Point terdekat di depan jika belum dilewati).",
+      "effectLabel": "Check Point aktif",
+      "effect": {
+        "type": "ACTIVATE_CHECKPOINT"
+      }
+    },
+    {
+      "id": "joker-03",
+      "category": "joker",
+      "title": "Angin Segar",
+      "kind": "benefit",
+      "text": "Maju 4 petak.",
+      "effectLabel": "Maju 4 petak",
+      "effect": {
+        "type": "MOVE_FORWARD",
+        "value": 4
+      }
+    },
+    {
+      "id": "joker-04",
+      "category": "joker",
+      "title": "Bonus Langkah",
+      "kind": "benefit",
+      "text": "Lempar dadu sekali lagi dan maju sesuai hasilnya.",
+      "effectLabel": "Lempar dadu lagi",
+      "effect": {
+        "type": "BONUS_ROLL"
+      }
+    },
+    {
+      "id": "joker-05",
+      "category": "joker",
+      "title": "Perisai Tendangan",
+      "kind": "benefit",
+      "text": "Kebal dari 1 kali tendangan pemain lain sampai giliranmu berikutnya.",
+      "effectLabel": "Kebal 1x tendangan",
+      "effect": {
+        "type": "KICK_SHIELD"
+      }
+    },
+    {
+      "id": "joker-06",
+      "category": "joker",
+      "title": "Tukar Nasib",
+      "kind": "benefit",
+      "text": "Tukar posisi bidakmu dengan pemain yang berada tepat di depanmu.",
+      "effectLabel": "Tukar dengan pemain di depan",
+      "effect": {
+        "type": "SWAP_AHEAD"
+      }
+    },
+    {
+      "id": "joker-07",
+      "category": "joker",
+      "title": "Jalur Pintas",
+      "kind": "benefit",
+      "text": "Jika ada tangga dalam jarak 10 petak di depanmu, naik ke ujungnya; jika tidak, maju 3 petak.",
+      "effectLabel": "Naik tangga terdekat / maju 3",
+      "effect": {
+        "type": "SHORTCUT_LADDER"
+      }
+    },
+    {
+      "id": "joker-08",
+      "category": "joker",
+      "title": "Radar Aman",
+      "kind": "benefit",
+      "text": "Kamu tidak bisa ditendang sampai melewati Check Point berikutnya.",
+      "effectLabel": "Anti tendangan sampai CP berikutnya",
+      "effect": {
+        "type": "RADAR"
+      }
+    },
+    {
+      "id": "joker-09",
+      "category": "joker",
+      "title": "Kartu Ganda",
+      "kind": "benefit",
+      "text": "Simpan kartu ini dan pakai kapan saja untuk menambah +3 petak.",
+      "effectLabel": "Simpan: +3 petak",
+      "effect": {
+        "type": "STORE_BONUS"
+      }
+    },
+    {
+      "id": "joker-10",
+      "category": "joker",
+      "title": "Kesempatan Kedua",
+      "kind": "benefit",
+      "text": "Jika sedang tertahan di START atau Check Point karena aturan angka 6, kamu boleh keluar sekarang.",
+      "effectLabel": "Bebas dari aturan angka 6",
+      "effect": {
+        "type": "STORE_ESCAPE"
+      }
+    },
+    {
+      "id": "joker-11",
+      "category": "joker",
+      "title": "Bantuan Teman",
+      "kind": "benefit",
+      "text": "Kamu dan pemain di posisi paling belakang sama-sama maju 3 petak.",
+      "effectLabel": "Kamu & pemain terakhir maju 3",
+      "effect": {
+        "type": "HELP_FRIEND"
+      }
+    },
+    {
+      "id": "joker-12",
+      "category": "joker",
+      "title": "Lompatan Katak",
+      "kind": "benefit",
+      "text": "Lompati 1 pemain di depanmu dan berhenti di petak setelahnya.",
+      "effectLabel": "Lompati 1 pemain",
+      "effect": {
+        "type": "LEAPFROG"
+      }
+    },
+    {
+      "id": "joker-13",
+      "category": "joker",
+      "title": "Terpeleset",
+      "kind": "loss",
+      "text": "Mundur 5 petak.",
+      "effectLabel": "Mundur 5 petak",
+      "effect": {
+        "type": "MOVE_BACKWARD",
+        "value": 5
+      }
+    },
+    {
+      "id": "joker-14",
+      "category": "joker",
+      "title": "Salah Jalur",
+      "kind": "loss",
+      "text": "Mundur 7 petak.",
+      "effectLabel": "Mundur 7 petak",
+      "effect": {
+        "type": "MOVE_BACKWARD",
+        "value": 7
+      }
+    },
+    {
+      "id": "joker-15",
+      "category": "joker",
+      "title": "Giliran Hangus",
+      "kind": "loss",
+      "text": "Lewati 1 giliran melempar dadu.",
+      "effectLabel": "Lewati 1 giliran",
+      "effect": {
+        "type": "SKIP_TURN"
+      }
+    },
+    {
+      "id": "joker-16",
+      "category": "joker",
+      "title": "Panggilan Pulang",
+      "kind": "loss",
+      "text": "Kembali ke Check Point terakhir yang sudah dilewati (atau ke START jika belum melewati Check Point).",
+      "effectLabel": "Kembali ke CP / START",
+      "effect": {
+        "type": "RECALL_CHECKPOINT"
+      }
+    },
+    {
+      "id": "joker-17",
+      "category": "joker",
+      "title": "Kena Dorong",
+      "kind": "loss",
+      "text": "Pemain di belakangmu boleh maju 3 petak mendekat ke arahmu.",
+      "effectLabel": "Pemain belakang maju 3",
+      "effect": {
+        "type": "PUSH_BEHIND"
+      }
+    },
+    {
+      "id": "joker-18",
+      "category": "joker",
+      "title": "Rem Mendadak",
+      "kind": "loss",
+      "text": "Mundur 3 petak.",
+      "effectLabel": "Mundur 3 petak",
+      "effect": {
+        "type": "MOVE_BACKWARD",
+        "value": 3
+      }
+    },
+    {
+      "id": "joker-19",
+      "category": "joker",
+      "title": "Pajak Langkah",
+      "kind": "loss",
+      "text": "Mundur 2 petak, lalu berikan giliran berikutnya ke pemain pilihanmu.",
+      "effectLabel": "Mundur 2 + pilih giliran berikut",
+      "effect": {
+        "type": "BACKWARD_GIVE_TURN",
+        "value": 2
+      }
+    },
+    {
+      "id": "joker-20",
+      "category": "joker",
+      "title": "Tali Licin",
+      "kind": "loss",
+      "text": "Turun 4 petak dari posisimu sekarang (minimal kotak 1).",
+      "effectLabel": "Turun 4 petak",
+      "effect": {
+        "type": "MOVE_BACKWARD",
+        "value": 4
+      }
+    },
+    {
+      "id": "joker-21",
+      "category": "joker",
+      "title": "Rebutan Kursi",
+      "kind": "loss",
+      "text": "Pilih 1 pemain lain untuk mundur 4 petak.",
+      "effectLabel": "Pilih pemain mundur 4",
+      "effect": {
+        "type": "CHOOSE_PUSH_BACK",
+        "value": 4
+      }
+    },
+    {
+      "id": "joker-22",
+      "category": "joker",
+      "title": "Sanksi Mendadak",
+      "kind": "loss",
+      "text": "Semua pemain di depanmu mundur 2 petak.",
+      "effectLabel": "Semua di depan mundur 2",
+      "effect": {
+        "type": "SANCTION_AHEAD",
+        "value": 2
+      }
+    },
+    {
+      "id": "joker-23",
+      "category": "joker",
+      "title": "Kena Imbas",
+      "kind": "loss",
+      "text": "Kamu dan pemain di depanmu sama-sama mundur 3 petak.",
+      "effectLabel": "Kamu & pemain depan mundur 3",
+      "effect": {
+        "type": "MUTUAL_RETREAT",
+        "value": 3
+      }
+    },
+    {
+      "id": "joker-24",
+      "category": "joker",
+      "title": "Salah Hitung",
+      "kind": "loss",
+      "text": "Mundur sesuai hasil dadu terakhir (jika belum ada, mundur 2 petak).",
+      "effectLabel": "Mundur sesuai dadu terakhir",
+      "effect": {
+        "type": "MOVE_BACKWARD_LAST_DICE"
+      }
+    },
+    {
+      "id": "joker-25",
+      "category": "joker",
+      "title": "Plot Twist Akhir",
+      "kind": "loss",
+      "text": "Tukar posisi bidakmu dengan pemain di posisi paling terakhir (kecuali yang sudah di FINISH).",
+      "effectLabel": "Tukar dengan pemain terakhir",
+      "effect": {
+        "type": "SWAP_LAST"
+      }
+    }
+  ]
+}
